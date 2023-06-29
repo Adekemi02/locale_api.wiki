@@ -26,7 +26,7 @@ The Locale API provides several endpoints to cater to your geospatial data needs
 - GET /api/v1/states/{state_id}: Obtain specific information about a single state, along with its metadata.
 - GET /api/v1/search/{query}: Effortlessly search for a region or state by name or ID.
 
-Future Enhancements:
+## Future Enhancements:
 
 1. Enhanced Frontend Integration: In future versions, a frontend application will be developed that seamlessly integrates with the Locale API. This will allow users to experience a user-friendly interface while harnessing the power of geospatial data.
 
