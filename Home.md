@@ -10,7 +10,9 @@ Locale is a powerful developer tool that provides geospatial information about N
 
 To integrate the Locale API into your frontend application, follow these steps:
 
-1. Obtain your API key: Sign up and log in for Locale to receive your unique API key and generate an access token. This will be used for authentication and authorization purposes.
+1. Obtain your API key: Sign up and log in for Locale to receive your unique API key and generate an access token. This will be used for authentication and authorization purposes. Copy the jwt token generated and paste it into the authorization header in this format:
+`Bearer the_jwt_token`
+This jwt_token is associated with the user API key.
 
 2. Make requests to the API: Utilize the available endpoints described in the documentation to retrieve data about regions (note that this is a geopolitical region/zone), states, and LGAs in Nigeria.
 ## Available Endpoints
